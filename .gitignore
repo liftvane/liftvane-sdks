@@ -1,1 +1,10 @@
 __pycache__/
+node_modules/
+dist/
+.turbo/
+.venv/
+vendor/
+composer.lock
+.env
+.env.*
+.DS_Store
